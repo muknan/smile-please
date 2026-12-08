@@ -49,3 +49,6 @@ next-env.d.ts
 .scratch/**/screens/
 playwright-report/
 test-results/
+
+CLAUDE.md
+.claude/
